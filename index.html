@@ -34,7 +34,7 @@
       "url": "https://hybridveteran.com/",
       "telephone": "+19093126588",
       "email": "marcos@hybridveteran.com",
-      "areaServed": {"@type": "AdministrativeArea", "name": "Southern California"},
+      "areaServed": [{"@type": "AdministrativeArea", "name": "Southern California"}, {"@type": "City", "name": "Riverside, CA"}, {"@type": "City", "name": "Moreno Valley, CA"}, {"@type": "City", "name": "Corona, CA"}, {"@type": "City", "name": "Menifee, CA"}, {"@type": "City", "name": "Murrieta, CA"}, {"@type": "City", "name": "Perris, CA"}],
       "makesOffer": [
         {
           "@type": "Offer",
@@ -387,6 +387,11 @@
             .nav-brand img { height: 90px; }
             .nav-brand-text strong { font-size: 1.2rem; }
         }
+        .hero-areas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 24px; max-width: 560px; }
+        .hero-areas div { border-left: 3px solid var(--gold); background: rgba(255,255,255,0.05); padding: 10px 14px; }
+        .hero-areas strong { display: block; color: var(--gold); font-family: 'Barlow Condensed','Barlow',sans-serif; text-transform: uppercase; letter-spacing: 0.5px; font-size: 1rem; margin-bottom: 3px; }
+        .hero-areas span { display: block; color: #d8dde4; font-size: 0.85rem; line-height: 1.4; }
+        @media (max-width: 640px) { .hero-areas { grid-template-columns: 1fr; } }
         .hero-buttons { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
         .hero-links { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin-top: 20px; }
         .hero-links a {
@@ -796,6 +801,10 @@
             <div class="hero-types">Gas &middot; Diesel &middot; Hybrid &middot; EV &middot; Cars &amp; Trucks</div>
             <h1>Mobile Pre-Purchase Vehicle Inspection<span>Southern California</span></h1>
             <p>Know what you are buying before you sign. Hybrid Veteran Vehicle Services sends an ASE-certified technician to the vehicle, gas or diesel, hybrid or EV, car or truck. You get a written condition report, photos, a full diagnostic scan, and battery data on hybrids and EVs when the vehicle supports it.</p>
+            <div class="hero-areas" aria-label="Service areas">
+                <div><strong>Riverside</strong><span>Riverside &middot; Moreno Valley &middot; Corona &middot; Norco &middot; Jurupa Valley &middot; Eastvale</span></div>
+                <div><strong>Menifee / Murrieta / Perris</strong><span>Menifee &middot; Murrieta &middot; Perris &mdash; Saturdays &amp; Sundays</span></div>
+            </div>
             <div class="hero-buttons">
                 <a href="#book" class="btn btn-primary">Request an Inspection</a>
                 <a href="tel:9093126588" class="btn btn-outline">Call (909) 312-6588</a>
